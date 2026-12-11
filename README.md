@@ -1,185 +1,105 @@
-<p align="center">
-  <img src="https://giffiles.alphacoders.com/220/220764.gif" alt="Night Coding" width="500" />
-</p>
-
-<h1 align="center">¡Hola! 👋 Soy Jhonatan Jácome</h1>
-
-<p align="center">
-  <strong>Ingeniero de Software Full Stack | Automatización e IA</strong>
-</p>
-
-<p align="center">
-  Bienvenido a mi repositorio GitHub 🚀 Aquí encontrarás proyectos que reflejan mi pasión por el desarrollo web moderno, la automatización inteligente y las tecnologías de vanguardia.
-</p>
-
-<p align="center">
-  <a href="https://jhonatanjacome.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portafolio_Web-FF6B6B?style=for-the-badge&logoColor=white" alt="Portafolio Web" />
-  </a>
-  <a href="https://www.linkedin.com/in/jhonatan-steven-jacome-/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:jhonatanjacome99@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
----
-
-## 🌟 Sobre mí
-
-Ingeniero de Software especializado en desarrollo Full Stack con experiencia comprobada en la creación de soluciones web modernas y eficientes. Mi enfoque combina el diseño de interfaces responsive, backend robusto y automatización de procesos para crear soluciones tecnológicas innovadoras de alto impacto.
-
-> 💼 **¿Quieres conocer más sobre mi trabajo?** Visita mi [portafolio web](https://jhonatanjacome.vercel.app) para explorar mis proyectos destacados y casos de éxito.
-
-### 💼 Experiencia Profesional
-
-- **Ecuabots-Smartmake** | Enero 2026 - Presente
-
-  - Desarrollo de aplicaciones web escalables con PHP (Laravel) y React
-  - Gestión de conexión multicanal y flujo de conversaciones mediante la plataforma Response
-  - Configuración de Dialogflow para el filtrado inteligente de interacciones y respuestas preestablecidas
-  - Orquestación de procesos automatizados integrando n8n con lógica de backend en PHP
-
-- **🤖 Programador Técnico de IA y Automatización** en **Simplia** (Sep 2025 - Ene 2026)
-  - Diseño y entrenamiento de chatbots/voicebots conversacionales con IA
-  - Construcción de flujos automatizados con n8n, Flowise y Chatwoot
-  - Integración de sistemas empresariales con CRMs y plataformas de agendamiento
-  - Implementación de soluciones con Gemini, ChatGPT y Lovable
-
-- **📊 Project Manager** en **Deinsa Global** (Mar 2025 - Ago 2025)
-  - Análisis estratégico y desarrollo de inteligencia de negocios
-  - Desarrollo de chatbot con IA para EV IMPORTS
-  - Automatización de captación de leads y alertas del sistema Delphos
-  - Diseño UI/UX del blog corporativo en Figma
-
-- **💻 Desarrollador Frontend** en **No Country** (Sep 2024 - Dic 2024)
-  - Implementación de interfaces responsive con React y TypeScript
-  - Desarrollo de sistema de filtros dinámicos para plataforma de adopción
-  - Trabajo en equipo ágil con code reviews semanales
-
-- **🌐 Desarrollador FullStack** en **Ms Export Flowers** (Dic 2023 - Sep 2024)
-  - Sistema web de control de inventarios con Laravel 10
-  - Portal público empresarial y módulo privado administrativo
-  - Automatización de procesos con notificaciones en tiempo real
-
-### 🎯 Áreas de Especialización
-
-- **Frontend Development**: Interfaces modernas y responsive con React, TypeScript y Tailwind CSS
-- **Backend Development**: APIs RESTful robustas con Laravel y arquitecturas escalables
-- **Automatización e IA**: Flujos automatizados, chatbots inteligentes y optimización de procesos
-- **UI/UX Design**: Diseño de experiencias de usuario con Figma y prototipado multidispositivo
-- **Análisis Estratégico**: Investigación de mercado y desarrollo de inteligencia de negocios
-
----
-
-## 🛠️ Stack de Tecnologías
-
 <div align="center">
 
-### 🎨 Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3178c6&height=190&section=header&text=Jhonatan%20J%C3%A1come&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Ingeniero%20de%20Software%20Full%20Stack%20%C2%B7%20Automatizaci%C3%B3n%20e%20IA&descSize=18&descAlignY=58" alt="Jhonatan Jácome" />
 
-### ⚙️ Backend & Databases
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3178C6&center=true&vCenter=true&width=640&lines=Laravel+%2B+React+en+producci%C3%B3n;Chatbots+y+voicebots+con+IA;Automatizaci%C3%B3n+con+n8n%2C+Dialogflow+y+APIs;Quito%2C+Ecuador+%C2%B7+Open+to+remote+work" alt="Typing SVG" /></a>
 
-### 🤖 AI & Automation
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Flowise](https://img.shields.io/badge/Flowise-6366F1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJMMyA3TDEyIDEyTDIxIDdMMTIgMloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0zIDEwTDEyIDE1TDIxIDEwTTMgMTRMMTIgMTlMMjEgMTQiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4=&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-FF6B9D?style=for-the-badge&logo=heart&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![Chatwoot](https://img.shields.io/badge/Chatwoot-1F93FF?style=for-the-badge&logo=chatwoot&logoColor=white)
-
-### 🛠️ Tools & Design
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<p>
+  <a href="https://jhonatanjacome.vercel.app"><img src="https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/jhonatan-steven-jacome-/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jhonatanjacome99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
 ---
 
+## 👋 Sobre mí
+
+Ingeniero de Software (Universidad Estatal de Bolívar, 2024) con experiencia real entregando sistemas web y automatizaciones que usan clientes: desde inventarios en Laravel hasta chatbots de IA conectados a CRMs y WhatsApp.
+
+Me interesa el punto donde el **backend robusto**, la **interfaz cuidada** y la **IA aplicada** se juntan para quitarle trabajo repetitivo a un equipo.
+
+> **EN:** Full-stack engineer (Laravel, React, Next.js, TypeScript) focused on AI automation: conversational agents, workflow orchestration and production web apps. Based in Quito, Ecuador. Open to remote opportunities.
+
+## 💼 Dónde he trabajado
+
+| Cuándo | Rol y empresa | Qué hice |
+| --- | --- | --- |
+| **Ene 2026 – hoy** | Desarrollador, **Ecuabots-Smartmake** | Apps web escalables con Laravel y React; conversaciones multicanal con respond.io; filtrado inteligente con Dialogflow; procesos automatizados con n8n y lógica de backend en PHP |
+| Sep 2025 – Ene 2026 | Programador técnico de IA y automatización, **Simplia** | Chatbots y voicebots con IA; flujos con n8n, Flowise y Chatwoot; integración con CRMs y agendamiento; Gemini, ChatGPT y Lovable |
+| Mar – Ago 2025 | Project Manager, **Deinsa Global** | Chatbot con IA para EV IMPORTS; automatización de captación de leads y alertas; UI/UX del blog corporativo en Figma. Reconocido en el *Leadership Acceleration Program* 2025 |
+| Sep – Dic 2024 | Desarrollador Frontend, **No Country** | React + TypeScript, filtros dinámicos para una plataforma de adopción, code reviews semanales en equipo ágil |
+| Dic 2023 – Sep 2024 | Desarrollador FullStack, **Ms Export Flowers** | Sistema de inventarios en Laravel 10, portal público y módulo administrativo, notificaciones en tiempo real |
+
+## 🔭 En lo que estoy ahora
+
+- 🤖 Agentes conversacionales para atención al cliente: respond.io, Dialogflow y n8n sobre un backend Laravel.
+- 🧠 Flujos de trabajo con agentes de código (Claude Code) y desarrollo guiado por especificaciones.
+- 🌐 Aplicaciones con **Next.js 16**, **Laravel 12**, PostgreSQL y Docker.
+- 📚 Aprendiendo: arquitectura multi-tenant, seguridad (OWASP) y SEO técnico.
+
+## 🛠️ Stack
+
 <div align="center">
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Jhonatanjacome07&theme=radical&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonatanjacome07&layout=compact&hide_border=true&langs_count=6)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Dialogflow](https://img.shields.io/badge/Dialogflow-FF9800?style=flat-square&logo=dialogflow&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-74aa9c?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Chatwoot](https://img.shields.io/badge/Chatwoot-1F93FF?style=flat-square&logo=chatwoot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 </div>
 
----
+## 🎯 Lo que mejor sé hacer
 
-## 🎓 Educación
+| | |
+| --- | --- |
+| 🧱 **Backend** | APIs REST con Laravel, modelado de datos, colas y notificaciones en tiempo real |
+| 🎨 **Frontend** | Interfaces responsive con React, Next.js y Tailwind, con diseño cuidado en Figma |
+| 🤖 **IA y automatización** | Chatbots y voicebots, integración con CRMs y WhatsApp, orquestación con n8n |
+| 📈 **Producto** | Análisis de negocio, captación de leads y puesta en marcha con equipos pequeños |
 
-**Ingeniero de Software**  
-Universidad Estatal de Bolívar | Guaranda, Ecuador  
-Noviembre 2019 - Mayo 2024
+## 📊 GitHub en números
 
----
+<div align="center">
 
-## 🏆 Certificaciones y Reconocimientos
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jhonatanjacome07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Estadísticas de GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonatanjacome07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes principales" />
 
-- **Leadership Acceleration Program** - Deinsa Global (2025)
-  - Reconocimiento por destacada labor en Research and Development
-  - Certificado por contribución al logro de objetivos y misión empresarial
+<img src="https://streak-stats.demolab.com?user=Jhonatanjacome07&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jhonatanjacome07&theme=tokyo-night&hide_border=true&area=true" alt="Actividad reciente" />
 
-## 📫 Conecta Conmigo
+</div>
 
-<p align="center">
-  <a href="https://jhonatanjacome.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portafolio-Visit_Website-FF6B6B?style=for-the-badge" alt="Portafolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/jhonatan-steven-jacome-/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:jhonatanjacome99@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/Jhonatanjacome07" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+## 🤝 Hablemos
 
-<p align="center">
-  📍 Tabacundo, Quito, Ecuador | 📱 +593 939459669
-</p>
+Estoy abierto a posiciones **full stack / IA y automatización**, de forma remota o híbrida. Si tu equipo necesita a alguien que entregue backend, interfaz y automatización con criterio, escríbeme.
 
----
+<div align="center">
 
-## 💡 ¿Trabajamos Juntos?
+📍 Quito, Ecuador · 🌎 Español nativo, inglés técnico
 
-Estoy siempre abierto a nuevas oportunidades y colaboraciones interesantes. Si tienes un proyecto en mente o simplemente quieres conectar, no dudes en contactarme.
+<a href="mailto:jhonatanjacome99@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-3178C6?style=for-the-badge&logo=gmail&logoColor=white" alt="Escríbeme" /></a>
+<a href="https://jhonatanjacome.vercel.app"><img src="https://img.shields.io/badge/Ver_portafolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Ver portafolio" /></a>
 
-<p align="center">
-  <a href="https://jhonatanjacome.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Explorar_Mi_Trabajo-4A90E2?style=for-the-badge&logo=rocket&logoColor=white" alt="Explorar Trabajo" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178c6,100:0f172a&height=100&section=footer" alt="" />
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jhonatanjacome07&color=red&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <i>"Transformando desafíos complejos en soluciones tecnológicas innovadoras y de alto impacto"</i>
-</p>
+</div>
