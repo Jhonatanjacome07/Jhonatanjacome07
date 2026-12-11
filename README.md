@@ -80,12 +80,27 @@ Me interesa el punto donde el **backend robusto**, la **interfaz cuidada** y la 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jhonatanjacome07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Estadísticas de GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonatanjacome07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes principales" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jhonatanjacome07&theme=github_dark" alt="Resumen del perfil" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jhonatanjacome07&theme=github_dark" alt="Estadísticas" width="48%" />
 
-<img src="https://streak-stats.demolab.com?user=Jhonatanjacome07&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jhonatanjacome07&theme=github_dark" alt="Lenguajes por repositorio" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jhonatanjacome07&theme=github_dark" alt="Lenguajes por commits" width="48%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jhonatanjacome07&theme=tokyo-night&hide_border=true&area=true" alt="Actividad reciente" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jhonatanjacome07&theme=github_dark&utcOffset=-5" alt="Horario más productivo (UTC-5)" width="48%" />
+<img src="https://streak-stats.demolab.com?user=Jhonatanjacome07&theme=github-dark-blue&hide_border=true" alt="Racha de contribuciones" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=Jhonatanjacome07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="Estadísticas de GitHub" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonatanjacome07&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes principales" width="48%" />
+
+### 🏆 Trofeos
+
+<img src="https://github-profile-trophy.vercel.app/?username=Jhonatanjacome07&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trofeos de GitHub" />
+
+### 📈 Actividad
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jhonatanjacome07&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribuciones%20%C3%BAltimos%2031%20d%C3%ADas" alt="Gráfico de contribuciones" />
+
+<img src="https://raw.githubusercontent.com/Jhonatanjacome07/Jhonatanjacome07/output/github-contribution-grid-snake-dark.svg" alt="Serpiente de contribuciones" />
 
 </div>
 
