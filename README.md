@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  Bienvenido a mi repositorio GitHub 🚀 Aquí encontrarás proyectos que reflejan mi pasión por el desarrollo web moderno, la automatización inteligente y las tecnologías de vanguardia.
+  Desarrollo aplicaciones web modernas, automatizo procesos y construyo asistentes conversacionales con IA.<br />
+  Aquí encontrarás los proyectos que reflejan ese trabajo. 🚀
 </p>
 
 <p align="center">
@@ -26,54 +27,84 @@
 
 ---
 
-## 🌟 Sobre mí
+## 🎓 Educación
 
-Ingeniero de Software especializado en desarrollo Full Stack con experiencia comprobada en la creación de soluciones web modernas y eficientes. Mi enfoque combina el diseño de interfaces responsive, backend robusto y automatización de procesos para crear soluciones tecnológicas innovadoras de alto impacto.
-
-> 💼 **¿Quieres conocer más sobre mi trabajo?** Visita mi [portafolio web](https://jhonatanjacome.vercel.app) para explorar mis proyectos destacados y casos de éxito.
-
-### 💼 Experiencia Profesional
-
-- **Ecuabots-Smartmake** | Enero 2026 - Presente
-
-  - Desarrollo de aplicaciones web escalables con PHP (Laravel) y React
-  - Gestión de conexión multicanal y flujo de conversaciones mediante la plataforma Response
-  - Configuración de Dialogflow para el filtrado inteligente de interacciones y respuestas preestablecidas
-  - Orquestación de procesos automatizados integrando n8n con lógica de backend en PHP
-
-- **🤖 Programador Técnico de IA y Automatización** en **Simplia** (Sep 2025 - Ene 2026)
-  - Diseño y entrenamiento de chatbots/voicebots conversacionales con IA
-  - Construcción de flujos automatizados con n8n, Flowise y Chatwoot
-  - Integración de sistemas empresariales con CRMs y plataformas de agendamiento
-  - Implementación de soluciones con Gemini, ChatGPT y Lovable
-
-- **📊 Project Manager** en **Deinsa Global** (Mar 2025 - Ago 2025)
-  - Análisis estratégico y desarrollo de inteligencia de negocios
-  - Desarrollo de chatbot con IA para EV IMPORTS
-  - Automatización de captación de leads y alertas del sistema Delphos
-  - Diseño UI/UX del blog corporativo en Figma
-
-- **💻 Desarrollador Frontend** en **No Country** (Sep 2024 - Dic 2024)
-  - Implementación de interfaces responsive con React y TypeScript
-  - Desarrollo de sistema de filtros dinámicos para plataforma de adopción
-  - Trabajo en equipo ágil con code reviews semanales
-
-- **🌐 Desarrollador FullStack** en **Ms Export Flowers** (Dic 2023 - Sep 2024)
-  - Sistema web de control de inventarios con Laravel 10
-  - Portal público empresarial y módulo privado administrativo
-  - Automatización de procesos con notificaciones en tiempo real
-
-### 🎯 Áreas de Especialización
-
-- **Frontend Development**: Interfaces modernas y responsive con React, TypeScript y Tailwind CSS
-- **Backend Development**: APIs RESTful robustas con Laravel y arquitecturas escalables
-- **Automatización e IA**: Flujos automatizados, chatbots inteligentes y optimización de procesos
-- **UI/UX Design**: Diseño de experiencias de usuario con Figma y prototipado multidispositivo
-- **Análisis Estratégico**: Investigación de mercado y desarrollo de inteligencia de negocios
+**Ingeniero de Software**
+Universidad Estatal de Bolívar · Guaranda, Ecuador
+*Noviembre 2019 – Mayo 2024*
 
 ---
 
-## 🛠️ Stack de Tecnologías
+## 🌟 Sobre mí
+
+Soy Ingeniero de Software con enfoque Full Stack. Diseño interfaces responsive, construyo backends robustos y automatizo procesos para crear soluciones web eficientes y de alto impacto.
+
+> 💼 Para ver proyectos destacados y casos de éxito, visita mi [portafolio web](https://jhonatanjacome.vercel.app).
+
+### 🎯 Áreas de especialización
+
+| Área | Qué hago |
+| --- | --- |
+| **Frontend** | Interfaces modernas y responsive con React, TypeScript y Tailwind CSS |
+| **Backend** | APIs RESTful robustas con Laravel y arquitecturas escalables |
+| **Automatización e IA** | Flujos automatizados, chatbots inteligentes y optimización de procesos |
+| **UI/UX** | Experiencias de usuario con Figma y prototipado multidispositivo |
+| **Análisis estratégico** | Investigación de mercado y desarrollo de inteligencia de negocios |
+
+---
+
+## 🏆 Certificaciones y reconocimientos
+
+**Leadership Acceleration Program** · Deinsa Global · 2025
+
+- Reconocimiento por su destacada labor en Research and Development.
+- Certificado por su contribución al logro de los objetivos y la misión de la empresa.
+
+---
+
+## 💼 Experiencia profesional
+
+### Ecuabots-Smartmake
+*Enero 2026 – Presente*
+
+- Desarrollo de aplicaciones web escalables con PHP (Laravel) y React.
+- Gestión de la conexión multicanal y del flujo de conversaciones con la plataforma Respond.
+- Configuración de Dialogflow para filtrar interacciones inteligentemente y dar respuestas preestablecidas.
+- Orquestación de procesos automatizados integrando n8n con la lógica de backend en PHP.
+
+### 🤖 Programador Técnico de IA y Automatización · Simplia
+*Septiembre 2025 – Enero 2026*
+
+- Diseño y entrenamiento de chatbots y voicebots conversacionales con IA.
+- Construcción de flujos automatizados con n8n, Flowise y Chatwoot.
+- Integración de sistemas empresariales con CRMs y plataformas de agendamiento.
+- Implementación de soluciones con Gemini, ChatGPT y Lovable.
+
+### 📊 Project Manager · Deinsa Global
+*Marzo 2025 – Agosto 2025*
+
+- Análisis estratégico y desarrollo de inteligencia de negocios.
+- Desarrollo de un chatbot con IA para EV IMPORTS.
+- Automatización de la captación de leads y de las alertas del sistema Delphos.
+- Diseño UI/UX del blog corporativo en Figma.
+
+### 💻 Desarrollador Frontend · No Country
+*Septiembre 2024 – Diciembre 2024*
+
+- Interfaces responsive con React y TypeScript.
+- Sistema de filtros dinámicos para una plataforma de adopción.
+- Trabajo en equipo ágil, con code reviews semanales.
+
+### 🌐 Desarrollador FullStack · Ms Export Flowers
+*Diciembre 2023 – Septiembre 2024*
+
+- Sistema web de control de inventarios con Laravel 10.
+- Portal público empresarial y módulo administrativo privado.
+- Automatización de procesos con notificaciones en tiempo real.
+
+---
+
+## 🛠️ Stack de tecnologías
 
 <div align="center">
 
@@ -88,22 +119,21 @@ Ingeniero de Software especializado en desarrollo Full Stack con experiencia com
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-### ⚙️ Backend & Databases
+### ⚙️ Backend y bases de datos
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🤖 AI & Automation
+### 🤖 IA y automatización
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Flowise](https://img.shields.io/badge/Flowise-6366F1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJMMyA3TDEyIDEyTDIxIDdMMTIgMloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0zIDEwTDEyIDE1TDIxIDEwTTMgMTRMMTIgMTlMMjEgMTQiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4=&logoColor=white)
 ![Lovable](https://img.shields.io/badge/Lovable-FF6B9D?style=for-the-badge&logo=heart&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 ![Chatwoot](https://img.shields.io/badge/Chatwoot-1F93FF?style=for-the-badge&logo=chatwoot&logoColor=white)
 
-### 🛠️ Tools & Design
+### 🛠️ Herramientas y diseño
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -125,23 +155,7 @@ Ingeniero de Software especializado en desarrollo Full Stack con experiencia com
 
 ---
 
-## 🎓 Educación
-
-**Ingeniero de Software**  
-Universidad Estatal de Bolívar | Guaranda, Ecuador  
-Noviembre 2019 - Mayo 2024
-
----
-
-## 🏆 Certificaciones y Reconocimientos
-
-- **Leadership Acceleration Program** - Deinsa Global (2025)
-  - Reconocimiento por destacada labor en Research and Development
-  - Certificado por contribución al logro de objetivos y misión empresarial
-
----
-
-## 📫 Conecta Conmigo
+## 📫 Conecta conmigo
 
 <p align="center">
   <a href="https://jhonatanjacome.vercel.app" target="_blank">
@@ -164,9 +178,9 @@ Noviembre 2019 - Mayo 2024
 
 ---
 
-## 💡 ¿Trabajamos Juntos?
+## 💡 ¿Trabajamos juntos?
 
-Estoy siempre abierto a nuevas oportunidades y colaboraciones interesantes. Si tienes un proyecto en mente o simplemente quieres conectar, no dudes en contactarme.
+Estoy abierto a nuevas oportunidades y colaboraciones. Si tienes un proyecto en mente o simplemente quieres conectar, escríbeme.
 
 <p align="center">
   <a href="https://jhonatanjacome.vercel.app" target="_blank">
